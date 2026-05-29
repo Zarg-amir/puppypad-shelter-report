@@ -1,0 +1,314 @@
+/* =========================================================================
+   PuppyPad — Colors & Type
+   The foundational CSS tokens for the brand. Import this once at the top of
+   any page that wants to look like PuppyPad.
+
+     <link rel="stylesheet" href="colors_and_type.css">
+
+   See README.md for full rationale + usage notes.
+   ========================================================================= */
+
+/* ---------- Fonts ------------------------------------------------------- */
+
+@font-face {
+  font-family: "AwesomeSerif";
+  src: url("fonts/AwesomeSerif.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("fonts/Schibsted_Grotesk-400_900.ttf") format("truetype-variations");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("fonts/Schibsted_Grotesk-400_900-Italic.ttf") format("truetype-variations");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("fonts/Bebas_Neue.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Tokens ------------------------------------------------------ */
+
+:root {
+  /* -- Brand colors --------------------------------------------------- */
+  --pp-navy:           #001B74;   /* The "ink" of the brand. Body + headings */
+  --pp-navy-soft:      rgba(0, 27, 116, 0.7);
+  --pp-navy-overlay:   rgba(0, 27, 116, 0.95);
+
+  /* -- CTA -- the single buy color ----------------------------------- */
+  --pp-green:          #028C2B;
+  --pp-green-dark:     #026A21;   /* hover */
+  --pp-green-glow:     rgba(2, 140, 43, 0.15);
+  --pp-green-neon:     rgba(41, 254, 29, 1);   /* upsell only */
+
+  /* -- Surfaces / sections ------------------------------------------- */
+  --pp-cream:          #FFF9F4;   /* warm: story / editorial */
+  --pp-sky:            #F2FFFF;   /* cool: hero / feature / benefit */
+  --pp-sky-tint:       rgb(225, 253, 253);
+  --pp-sky-edge:       rgb(225, 255, 255);
+  --pp-peach:          rgb(255, 240, 228);     /* selected state */
+  --pp-peach-deep:     rgb(255, 213, 179);
+  --pp-white:          #FFFFFF;
+  --pp-gray-bg:        rgb(224, 224, 224);     /* image loading bg */
+
+  /* -- Accents -------------------------------------------------------- */
+  --pp-yellow-pad:     #FFF8BD;   /* eyebrow pills, marquee, highlighter */
+  --pp-yellow-save:    rgb(255, 242, 128);
+  --pp-red-strike:     rgb(217, 83, 79);
+  --pp-red-error:      rgb(255, 107, 107);
+  --pp-red-error-bg:   rgb(255, 229, 229);
+  --pp-red-stock:      rgb(255, 235, 235);
+  --pp-orange-star:    #F8A52B;   /* Loox amber stars only */
+
+  /* -- Text ----------------------------------------------------------- */
+  --pp-text:           #001B74;
+  --pp-text-muted:     rgb(54, 54, 54);
+  --pp-text-muted-soft: rgb(102, 102, 102);
+  --pp-text-muted-cool: rgb(51, 68, 85);
+  --pp-text-disabled:  rgb(153, 153, 153);
+
+  /* -- Lines / borders ----------------------------------------------- */
+  --pp-line:           0.5px solid var(--pp-navy);   /* SIGNATURE hairline */
+  --pp-line-1px:       1px solid var(--pp-navy);
+  --pp-line-active:    2px solid var(--pp-navy);
+  --pp-line-gray:      1px solid rgb(224, 224, 224);
+  --pp-line-light:     2px solid rgb(229, 229, 229);
+
+  /* -- Overlays ------------------------------------------------------- */
+  --pp-scrim:          rgba(0, 0, 0, 0.6);
+  --pp-scrim-image:    rgba(0, 0, 0, 0.8);
+
+  /* -- Radii ---------------------------------------------------------- */
+  --pp-r-none:         0px;
+  --pp-r-card:         5px;       /* default — cards, sections, images */
+  --pp-r-soft:         8px;       /* form inputs, option pills */
+  --pp-r-medium:       10px;
+  --pp-r-thumb:        12px;      /* PDP thumbnails */
+  --pp-r-large:        14px;
+  --pp-r-pill:         50px;      /* buttons */
+  --pp-r-chip:         100px;     /* sticky nav, meta tags */
+  --pp-r-pill-form:    999px;
+  --pp-r-circle:       50%;
+
+  /* -- Shadows -------------------------------------------------------- */
+  --pp-shadow-sticky:  0 4px 15px rgba(0, 0, 0, 0.1);
+  --pp-shadow-card:    0 4px 10px rgba(0, 0, 0, 0.06);
+  --pp-shadow-cta:     0 8px 18px rgba(2, 140, 43, 0.15);
+  --pp-shadow-back:    0 8px 18px rgba(128, 128, 128, 0.15);
+  --pp-shadow-modal:   0 2px 8px rgba(0, 0, 0, 0.15);
+  --pp-shadow-overlay: 0 12px 34px rgba(0, 0, 0, 0.12);
+
+  /* -- Spacing scale (px-absolute, not a strict ratio) --------------- */
+  --pp-sp-1:  4px;
+  --pp-sp-2:  8px;
+  --pp-sp-3:  10px;
+  --pp-sp-4:  12px;
+  --pp-sp-5:  15px;
+  --pp-sp-6:  20px;
+  --pp-sp-7:  30px;
+  --pp-sp-8:  40px;
+  --pp-sp-9:  60px;
+  --pp-sp-10: 80px;
+  --pp-sp-11: 90px;
+
+  /* -- Section padding ----------------------------------------------- */
+  --pp-section-py-mobile:  40px;
+  --pp-section-py-tablet:  60px;
+  --pp-section-py-desktop: 80px;
+  --pp-section-px:         20px;
+
+  /* -- Container widths ---------------------------------------------- */
+  --pp-cont-narrow:    600px;
+  --pp-cont-reading:   800px;
+  --pp-cont-default:   1200px;
+  --pp-cont-wide:      1400px;
+
+  /* -- Motion --------------------------------------------------------- */
+  --pp-dur-fast:       150ms;
+  --pp-dur-base:       300ms;
+  --pp-dur-medium:     400ms;
+  --pp-dur-slow:       500ms;
+  --pp-ease-smooth:    cubic-bezier(0.4, 0, 0.2, 1);
+  --pp-trans-all:      all var(--pp-dur-base);   /* the brand's go-to */
+
+  /* -- Type families -------------------------------------------------- */
+  --pp-font-display:   "AwesomeSerif", Georgia, serif;
+  --pp-font-body:      "Schibsted Grotesk", system-ui, -apple-system, Arial, sans-serif;
+  --pp-font-caps:      "Bebas Neue", "Arial Narrow", sans-serif;
+
+  /* -- Type scale (raw sizes) ---------------------------------------- */
+  --pp-fs-display-xl:  60px;   /* cozybed upsell hero */
+  --pp-fs-display-lg:  50px;   /* listicle hero */
+  --pp-fs-display-md:  45px;
+  --pp-fs-display-sm:  40px;   /* workhorse h1/h2 */
+  --pp-fs-h3:          30px;
+  --pp-fs-bebas-lg:    40px;
+  --pp-fs-bebas-md:    30px;   /* marquee, key-trait labels */
+  --pp-fs-bebas-25:    25px;   /* size / offer titles */
+  --pp-fs-bebas-20:    20px;   /* color swatch labels */
+  --pp-fs-lead:        25px;
+  --pp-fs-body-lg:     20px;
+  --pp-fs-body:        16px;
+  --pp-fs-small:       14px;
+  --pp-fs-micro:       12px;
+
+  /* -- Type weights --------------------------------------------------- */
+  --pp-fw-regular:     400;
+  --pp-fw-medium:      500;
+  --pp-fw-semibold:    600;
+  --pp-fw-bold:        700;
+  --pp-fw-heavy:       800;
+}
+
+/* =========================================================================
+   Semantic typography classes
+   ========================================================================= */
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+.pp-body {
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-body);
+  line-height: 1.6;
+  color: var(--pp-text);
+  background: var(--pp-white);
+}
+
+/* Headings — AwesomeSerif, navy, generous line-height ------------------- */
+
+.pp-h1,
+h1.pp {
+  font-family: var(--pp-font-display);
+  font-size: var(--pp-fs-display-lg);
+  line-height: 1.2;
+  color: var(--pp-text);
+  margin: 0 0 var(--pp-sp-6);
+}
+
+.pp-h2,
+h2.pp {
+  font-family: var(--pp-font-display);
+  font-size: var(--pp-fs-display-sm);
+  line-height: 1.4;
+  color: var(--pp-text);
+  margin: 0 0 var(--pp-sp-6);
+}
+
+.pp-h3,
+h3.pp {
+  font-family: var(--pp-font-display);
+  font-size: var(--pp-fs-h3);
+  line-height: 1.4;
+  color: var(--pp-text);
+  margin: 0 0 var(--pp-sp-5);
+}
+
+.pp-display-xl { font-family: var(--pp-font-display); font-size: var(--pp-fs-display-xl); line-height: 1.1; color: var(--pp-text); }
+.pp-display-md { font-family: var(--pp-font-display); font-size: var(--pp-fs-display-md); line-height: 1.4; color: var(--pp-text); }
+
+/* Bebas Neue caps — eyebrows, marquees, labels -------------------------- */
+
+.pp-eyebrow-bebas {
+  font-family: var(--pp-font-caps);
+  font-size: var(--pp-fs-bebas-md);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--pp-text);
+  line-height: 1;
+}
+
+.pp-label-bebas {
+  font-family: var(--pp-font-caps);
+  font-size: var(--pp-fs-bebas-25);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--pp-text);
+  line-height: 1;
+}
+
+.pp-label-bebas-sm {
+  font-family: var(--pp-font-caps);
+  font-size: var(--pp-fs-bebas-20);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--pp-text);
+  line-height: 1;
+}
+
+/* Body type scale ------------------------------------------------------- */
+
+.pp-lead {
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-lead);
+  line-height: 1.3;
+  color: var(--pp-text);
+}
+
+.pp-body-lg {
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-body-lg);
+  line-height: 1.5;
+  color: var(--pp-text);
+}
+
+.pp-body {
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-body);
+  line-height: 1.6;
+  color: var(--pp-text);
+}
+
+.pp-small {
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-small);
+  line-height: 1.5;
+  color: var(--pp-text);
+}
+
+.pp-micro {
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-micro);
+  font-weight: var(--pp-fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--pp-text);
+}
+
+/* Eyebrow pill — the yellow "THIS IS WHAT KIND OF SECTION FOLLOWS" tag --- */
+.pp-eyebrow-pill {
+  display: inline-block;
+  background: var(--pp-yellow-pad);
+  border-radius: var(--pp-r-chip);
+  padding: 8px 20px;
+  font-family: var(--pp-font-body);
+  font-size: var(--pp-fs-micro);
+  font-weight: var(--pp-fw-bold);
+  text-transform: uppercase;
+  color: var(--pp-text);
+  letter-spacing: 0.04em;
+}
+
+/* Yellow highlighter "marker on a printed page" -------------------------- */
+.pp-highlight {
+  background-image: linear-gradient(180deg, transparent 60%, var(--pp-yellow-pad) 60%);
+  padding: 0 .05em;
+}

@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <title>The Shelter Report · How 30 untrained dogs used the same pee pad · PuppyPad</title>
+  <meta name="description" content="A Wisconsin shelter director got 30 untrained dogs to use the same pee pad in one week, without a single training session. Here's the patented pheromone inside the fabric, and why 150,000+ U.S. dog parents have made the switch."/>
+
+  <!-- Bootstrap 4 (the only CSS library; required by CheckoutChamp) -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+
+  <!-- Design system tokens + fonts, then page styles -->
+  <link rel="stylesheet" href="assets/colors_and_type.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+
+  <!-- MCP Ticker component CSS + Shelter-Report restyle, and static sticky-bar override -->
+  <style>
+    /* ===== MCP component: Ticker (cc-ticker) ===== */
+    .cc-ticker { width: 100%; overflow: hidden; background: rgba(11, 18, 32, 1); }
+    .cc-ticker-container { display: flex; flex-wrap: nowrap; align-items: center; width: 100%; overflow: hidden; white-space: nowrap; position: relative; padding: 5px 0; }
+    .cc-ticker-track { display: inline-flex; align-items: center; gap: 50px; flex-shrink: 0; will-change: transform; animation: cc-ticker-scroll var(--ticker-duration, 40s) linear infinite; }
+    .cc-ticker-container:hover .cc-ticker-track { animation-play-state: paused; }
+    @keyframes cc-ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+    .cc-ticker-container[reverseScroll="true"] .cc-ticker-track { animation-name: cc-ticker-scroll-rev; }
+    @keyframes cc-ticker-scroll-rev { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+    .cc-ticker-element { display: inline-flex; align-items: center; margin-right: 0; padding: 10px 14px; font: 600 14px/1.1 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: #fff; flex: 0 0 auto; }
+    .cc-ticker-img { width: 28px; height: 28px; margin-right: 10px; border-radius: 50%; object-fit: cover; flex: 0 0 28px; }
+    .cc-ticker-icon { font-size: 14px; opacity: 0.95; flex: 0 0 auto; width: 16px; text-align: center; }
+    .cc-ticker-text { display: inline-block; margin-left: 10px; }
+    .cc-ticker-container[hideImage="true"] img { display: none !important; }
+    .cc-ticker-container[hideIcon="true"] i { display: none !important; }
+    .cc-ticker-container[hideImage="true"][hideIcon="true"] .cc-ticker-text { margin-left: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      .cc-ticker-track { animation: none !important; }
+      .cc-ticker-container { overflow-x: auto; overflow-y: hidden; }
+    }
+    @media (max-width: 768px) {
+      .cc-ticker-element { padding: 8px 12px; font-size: 13px; }
+      .cc-ticker-track { gap: 30px; }
+    }
+
+    /* ===== Shelter-Report restyle of the ticker (yellow band, navy Bebas) ===== */
+    .cc-ticker.sr-rule-ticker { background: var(--pp-yellow-pad, #FFF8BD); border-top: 1px solid var(--pp-navy, #001B74); border-bottom: 1px solid var(--pp-navy, #001B74); }
+    .sr-rule-ticker .cc-ticker-container { padding: 14px 0; }
+    .sr-rule-ticker .cc-ticker-track { gap: 0; }
+    .sr-rule-ticker .cc-ticker-element { color: var(--pp-navy, #001B74); font-family: "Bebas Neue", "Arial Narrow", sans-serif; font-size: 28px; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1; padding: 0 22px; }
+    .sr-rule-ticker .cc-ticker-text { margin-left: 0; }
+    .sr-rule-ticker .bullet { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--pp-navy, #001B74); }
+    @media (max-width: 720px) {
+      .sr-rule-ticker .cc-ticker-element { font-size: 22px; padding: 0 16px; }
+    }
+
+    /* ===== Sticky CTA: render statically (no scroll JS) ===== */
+    .sr-sticky { opacity: 1 !important; visibility: visible !important; transform: translateX(-50%) !important; }
+  </style>
+</head>
+<body id="top">
+<!--
+window.routes = ["/listicle", "/productpage"];
+
+window.navigations = {
+  listicle: {
+    "cta-hero": "productpage",
+    "cta-statement": "productpage",
+    "cta-finding-1": "productpage",
+    "cta-finding-2": "productpage",
+    "cta-finding-3": "productpage",
+    "cta-finding-4": "productpage",
+    "cta-finding-5": "productpage",
+    "cta-promise": "productpage",
+    "cta-sticky": "productpage"
+  }
+};
+-->
+
+  <!-- ===================== Header ===================== -->
+  <div class="sr-announce">
+    <span>Free U.S. shipping</span>
+    <span class="sep">·</span>
+    <span><b>90-day</b> money-back guarantee</span>
+    <span class="sep">·</span>
+    <span>3 free training gifts</span>
+  </div>
+  <header class="sr-top">
+    <div class="file">File · The Shelter Report</div>
+    <a class="brand" href="#top" aria-label="PuppyPad" action="none">
+      <img src="assets/img/navy-wordmark.svg" alt="PuppyPad"/>
+    </a>
+    <div class="rating">
+      <span class="stars">★★★★★</span>
+      <span><b>4.8</b> · 3,247 reviews</span>
+    </div>
+  </header>
+
+  <!-- ===================== Byline ===================== -->
+  <section class="sr-byline">
+    <div class="wrap">
+      <div class="from">
+        <span class="av">P</span>
+        <span>From the team at <b>PuppyPad</b><span class="sep">·</span>What we learned from 200+ U.S. shelters</span>
+      </div>
+      <div class="meta">May 2026 · 7-min read</div>
+    </div>
+  </section>
+
+  <!-- ===================== Hero (magnet hook) ===================== -->
+  <section class="sr-hero">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow"><span class="dot"></span>150,000+ five-star reviews</div>
+        <h1>This new pee pad <span class="hl">attracts dogs like a magnet</span>. 🧲</h1>
+        <p class="lede">The scent woven into every PuppyPad is the same one dogs respond to in real grass. They sniff once. They walk over. They use it.</p>
+        <p class="lede">No clicker. No treats. No training. <b>150,000+ American dog parents have already made the switch.</b></p>
+        <div class="stars-row">
+          <span class="stars">★★★★★</span>
+          <b>4.8</b>
+          <span class="dim">· 150,000+ five-star reviews · America's #1 reusable pee pad</span>
+        </div>
+        <div class="ctas">
+          <a class="sr-btn lg" id="cta-hero" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+            Check Availability
+            <span class="arr">→</span>
+          </a>
+          <a class="secondary" href="#findings" action="none">Read the report ↓</a>
+        </div>
+      </div>
+
+      <div class="lead-photo">
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/img/dog-on-pad.png">
+          <source src="assets/video/dog-using-pad.mp4" type="video/mp4"/>
+        </video>
+        <div class="cap">
+          <span><b>Photo</b>A PuppyPad in a foster home · Wisconsin · May 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Trust band ===================== -->
+  <section class="sr-trust">
+    <div class="wrap">
+      <div class="item">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5 4.9 1.3 7L12 18l-6.3 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+        </span>150,000+ Five-Star Reviews
+      </div>
+      <div class="item">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11L12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>
+        </span>Used by 200+ U.S. Shelters
+      </div>
+      <div class="item">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+        </span>Free U.S. Shipping
+      </div>
+      <div class="item">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>90-Day Money-Back Guarantee
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Exhibit A — The Mechanism ===================== -->
+  <section class="sr-section" id="mechanism">
+    <div class="wrap">
+      <div class="sr-chapter">
+        <div class="num"><em>i.</em></div>
+        <div class="name">What we found<em>Disposables aren't pee pads. They're paper towels.</em></div>
+        <div class="tag">The mechanism</div>
+      </div>
+
+      <div class="sr-mechanism">
+        <div class="copy">
+          <h2>Your dog isn't broken. The pad was.</h2>
+          <p>Disposables are plastic and cotton. To a dog's nose, they're invisible. There's <b>nothing</b> in them that says <i>bathroom</i>.</p>
+          <p>So your dog ignores them. Pees right next to them. And you spend $75 a month feeling like a bad dog mom.</p>
+          <p><span class="hl">It was never your dog. It was the product.</span></p>
+          <p>Every PuppyPad has a patented pheromone woven into the fiber. The same scent dogs find in real grass. Her brain reads "bathroom here." She walks over. She uses it.</p>
+          <p>The pheromone is <b>woven in</b>, not sprayed on. Detergent can't reach it. It survives 300+ washes.</p>
+
+          <div class="callout">
+            <div class="big">300+</div>
+            <div class="lbl">washes before the scent fades. Shelters have ours that are 2 years old. Still working.</div>
+          </div>
+        </div>
+
+        <div class="sr-nose">
+          <div class="lbl">Side-by-side · what your dog actually smells</div>
+          <div class="grid">
+            <div>
+              <h4><em>Disposables</em></h4>
+              <div class="what">plastic + cotton</div>
+              <div class="illo">
+                <svg viewBox="0 0 200 130" fill="none" aria-hidden="true">
+                  <line x1="0" y1="118" x2="200" y2="118" stroke="#001B74" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+                  <rect x="50" y="100" width="100" height="18" rx="2" fill="white" stroke="#001B74" stroke-width="0.8"/>
+                  <text x="100" y="113" text-anchor="middle" font-family="Schibsted Grotesk, sans-serif" font-size="6" font-weight="700" fill="#001B74" letter-spacing="0.1em">DISPOSABLE PAD</text>
+                  <g transform="translate(60 10)">
+                    <path d="M40 20 C 40 10 56 6 65 14 C 74 6 90 10 90 20 C 90 30 80 40 65 44 C 50 40 40 30 40 20 Z" fill="#001B74" opacity="0.92"/>
+                    <path d="M62 22 C 62 18 68 18 68 22 Z" fill="#FFF9F4"/>
+                    <line x1="65" y1="40" x2="65" y2="56" stroke="#001B74" stroke-width="1.4" stroke-dasharray="3 3"/>
+                    <line x1="65" y1="56" x2="65" y2="78" stroke="#001B74" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.4"/>
+                  </g>
+                  <text x="50" y="46" font-family="AwesomeSerif, serif" font-style="italic" font-size="22" fill="#001B74" opacity="0.55">?</text>
+                  <text x="158" y="56" font-family="AwesomeSerif, serif" font-style="italic" font-size="18" fill="#001B74" opacity="0.4">?</text>
+                  <text x="38" y="74" font-family="AwesomeSerif, serif" font-style="italic" font-size="14" fill="#001B74" opacity="0.35">?</text>
+                </svg>
+              </div>
+              <span class="verdict bad">Nothing to recognize</span>
+            </div>
+            <div>
+              <h4><em>PuppyPad</em></h4>
+              <div class="what">patented pheromone</div>
+              <div class="illo">
+                <svg viewBox="0 0 200 130" fill="none" aria-hidden="true">
+                  <line x1="0" y1="118" x2="200" y2="118" stroke="#001B74" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+                  <rect x="50" y="100" width="100" height="18" rx="2" fill="#FFF8BD" stroke="#001B74" stroke-width="0.8"/>
+                  <circle cx="68" cy="109" r="2" fill="#001B74"/>
+                  <circle cx="84" cy="109" r="2" fill="#001B74"/>
+                  <circle cx="100" cy="109" r="2" fill="#001B74"/>
+                  <circle cx="116" cy="109" r="2" fill="#001B74"/>
+                  <circle cx="132" cy="109" r="2" fill="#001B74"/>
+                  <g transform="translate(60 10)">
+                    <path d="M40 20 C 40 10 56 6 65 14 C 74 6 90 10 90 20 C 90 30 80 40 65 44 C 50 40 40 30 40 20 Z" fill="#001B74"/>
+                    <path d="M62 22 C 62 18 68 18 68 22 Z" fill="#FFF9F4"/>
+                  </g>
+                  <g>
+                    <ellipse class="puff p1" cx="80" cy="84" rx="6" ry="3" fill="#028C2B" opacity="0.65"/>
+                    <ellipse class="puff p2" cx="100" cy="74" rx="8" ry="3.5" fill="#028C2B" opacity="0.55"/>
+                    <ellipse class="puff p3" cx="120" cy="80" rx="5" ry="2.5" fill="#028C2B" opacity="0.6"/>
+                    <ellipse class="puff p4" cx="92" cy="64" rx="4" ry="2" fill="#028C2B" opacity="0.5"/>
+                    <ellipse class="puff p1" cx="112" cy="62" rx="5" ry="2.5" fill="#028C2B" opacity="0.55"/>
+                  </g>
+                  <text x="155" y="74" font-family="Schibsted Grotesk, sans-serif" font-size="6.5" font-weight="800" fill="#001B74" letter-spacing="0.1em">PHEROMONE</text>
+                  <text x="155" y="82" font-family="Schibsted Grotesk, sans-serif" font-size="6.5" font-weight="800" fill="#001B74" letter-spacing="0.1em">SIGNAL</text>
+                </svg>
+              </div>
+              <span class="verdict good">Bathroom here</span>
+            </div>
+          </div>
+          <div class="footnote">Illustration. Pheromone is undetectable to humans.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Exhibit B — The Director's Statement ===================== -->
+  <section class="sr-section" id="statement">
+    <div class="wrap">
+      <div class="sr-chapter">
+        <div class="num"><em>ii.</em></div>
+        <div class="name">What the shelter director told us<em>Trevor M. · Eau Claire, WI</em></div>
+        <div class="tag">200+ U.S. shelters</div>
+      </div>
+
+      <div class="sr-statement">
+        <div class="photo">
+          <span class="pin">Intake · 6:42am</span>
+          <img src="assets/img/pad-in-crate.jpg" alt="A PuppyPad inside a Wisconsin shelter playpen"/>
+          <div class="scribble">
+            "Two pads. Eight dogs. Zero accidents this morning."
+            <div style="font-family: var(--pp-font-body); font-style: normal; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.55; margin-top: 8px; font-weight: 700;">
+              Wisconsin Animal Rescue
+            </div>
+          </div>
+        </div>
+
+        <div class="quote-block">
+          <blockquote class="pull">
+            Last month it was <span class="hl">30 untrained dogs</span>. Every one used the pad in the first week. No commands. No treats. They just know.
+          </blockquote>
+
+          <div class="attrib">
+            <div class="av">T</div>
+            <div class="nm">
+              <b>Trevor M.</b>
+              <small>Shelter Director · Eau Claire, WI · 14 years in animal rescue</small>
+            </div>
+          </div>
+
+          <div class="body-r">
+            <p>Most of the dogs through our doors have never used a pad. Strays. Owner-surrenders. Puppies straight from a hoarding case.</p>
+            <p>Two years ago we put a PuppyPad down. <b>The dogs walked straight to it.</b> The terrified Chihuahua we pulled in on a Tuesday sniffed it twice and peed on it. First time.</p>
+            <p>It still works. We have pads here that are two years old.</p>
+            <p style="margin-top: 18px;">
+              <a class="sr-btn" id="cta-statement" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+                Check Availability
+                <span class="arr">→</span>
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Exhibit C — The Math ===================== -->
+  <section class="sr-section" id="math">
+    <div class="wrap">
+      <div class="sr-chapter">
+        <div class="num"><em>iii.</em></div>
+        <div class="name">The math<em>One year of disposables vs one PuppyPad</em></div>
+        <div class="tag">Per-dog cost</div>
+      </div>
+
+      <div class="sr-math">
+        <div class="copy">
+          <h2>$2,000 in two years. On pads your dog doesn't even recognize.</h2>
+          <p>The average dog parent goes through <b>120 disposable pads a month</b>. That's $75. $900 a year. $2,000 over two.</p>
+          <p><span class="hl">Money in the trash.</span></p>
+          <p>One PuppyPad lasts over a year. Toss it in the washer. Hose it off in the yard. The pheromone never washes out.</p>
+          <p><b>$0.14 a day vs $2.71 a day.</b> Pays for itself inside the first month.</p>
+        </div>
+
+        <div>
+          <div class="ledger">
+            <div class="h">
+              <div></div>
+              <div>Disposables</div>
+              <div>PuppyPad</div>
+            </div>
+            <div class="row">
+              <div class="lbl">Per day</div>
+              <div class="dis">$2.71</div>
+              <div class="pp">$0.14</div>
+            </div>
+            <div class="row">
+              <div class="lbl">Per month</div>
+              <div class="dis">$75</div>
+              <div class="pp">$4.20</div>
+            </div>
+            <div class="row">
+              <div class="lbl">Year 1</div>
+              <div class="dis">$900</div>
+              <div class="pp">$49</div>
+            </div>
+            <div class="row">
+              <div class="lbl">Year 2</div>
+              <div class="dis">$1,800</div>
+              <div class="pp">$49</div>
+            </div>
+            <div class="totals">
+              <div>Two-year cost</div>
+              <div class="red">$1,800</div>
+              <div>$49</div>
+            </div>
+          </div>
+
+          <div class="savings">
+            <div class="big">~ $1,751 saved</div>
+            <div class="lbl">over two years<br/>per dog</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Marquee 1 (MCP Ticker) ===================== -->
+  <div class="cc-ticker sr-rule-ticker" data-ticker aria-hidden="true">
+    <div class="cc-ticker-container" reverseScroll="false" data-ticker-container editMode="false" hideImage="true" hideIcon="true">
+      <div class="cc-ticker-track cc-ticker-track--a" data-track="a">
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Patented Pheromone Woven Into Every Fiber</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">No Training Required</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Used By 200+ U.S. Shelters</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Replaces 1,000+ Disposable Pads</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Holds 4 Full Pees · Won't Leak</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">300+ Wash Cycles</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Antimicrobial · Anti-Slip</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">90-Day Risk-Free Trial</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">150,000+ Five-Star Reviews</span><span class="bullet"></span></div>
+      </div>
+      <div class="cc-ticker-track cc-ticker-track--b" data-track="b"></div>
+    </div>
+  </div>
+
+  <!-- ===================== Findings ===================== -->
+  <div id="findings">
+
+    <!-- Finding 1 -->
+    <section class="sr-finding" id="finding-1">
+      <div class="wrap">
+        <div class="copy">
+          <span class="num"><span class="n"><em>1.</em></span> No training needed</span>
+          <h3>Dogs use it on the <span class="hl">first sniff</span>.</h3>
+          <div class="body">
+            <p>You know that moment when your dog pees <em>right next</em> to the pad?</p>
+            <p>That's not a stubborn dog. That's a pad with nothing to say.</p>
+            <p>Every PuppyPad has a patented pheromone woven into the fiber. Your dog smells it. Her brain reads "bathroom here." She walks over and uses it.</p>
+            <p><span class="hl">First time. Every time.</span></p>
+            <div class="lq">
+              "I didn't say a word. Just put it down. Lucy sniffed it and peed on it. Four years of accidents. Done."
+              <span class="who">— Linda Marchetti · Pittsburgh, PA</span>
+            </div>
+          </div>
+          <a class="sr-btn mini-cta" id="cta-finding-1" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+            Check Availability
+            <span class="arr">→</span>
+          </a>
+        </div>
+        <div class="photo">
+          <img src="assets/img/lifestyle-1.png" alt="Dogs use it on the first sniff."/>
+          <div class="cap"><em>Photo:</em>A golden retriever puppy, day one.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finding 2 -->
+    <section class="sr-finding flip" id="finding-2">
+      <div class="wrap">
+        <div class="copy">
+          <span class="num"><span class="n"><em>2.</em></span> The shelter test</span>
+          <h3>The dogs nobody could train <span class="hl">use it on instinct</span>.</h3>
+          <div class="body">
+            <p>We didn't invent this in a marketing office. <b>200+ U.S. shelters</b> were using PuppyPad before we sold a single one to families.</p>
+            <p>Strays. Owner-surrenders. Aggressive chewers. The kind of dogs nobody can train in a week.</p>
+            <p>When dogs that can't be trained use the pad on the first sniff, <span class="hl">you stop wondering whether it'll work on yours.</span></p>
+            <div class="lq">
+              "My breeder friend uses these in her whelping box. So I tried them with my 14-year-old rescue. It's like she was literally drawn to it like magic."
+              <span class="who">— Linda K. · Pittsburgh, PA</span>
+            </div>
+          </div>
+          <a class="sr-btn mini-cta" id="cta-finding-2" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+            Check Availability
+            <span class="arr">→</span>
+          </a>
+        </div>
+        <div class="photo">
+          <img src="assets/img/pad-in-whelping-box.jpeg" alt="The dogs nobody could train use it on instinct."/>
+          <div class="cap"><em>Field:</em>A litter of newborns on a single PuppyPad.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finding 3 -->
+    <section class="sr-finding" id="finding-3">
+      <div class="wrap">
+        <div class="copy">
+          <span class="num"><span class="n"><em>3.</em></span> The economics</span>
+          <h3>One pad replaces <span class="hl">1,000+ disposables</span>.</h3>
+          <div class="body">
+            <p>You're burning through <b>120 disposable pads a month</b>. $75 down the drain. $900 a year.</p>
+            <p>One PuppyPad lasts over a year. Throw it in the wash. Hose it off. The pheromone never washes out.</p>
+            <p><span class="hl">Pays for itself in 30 days.</span></p>
+            <div class="lq">
+              "Might seem a bit expensive at first. But the money I've saved already paid for a vacation."
+              <span class="who">— Sandra Hopkins · Phoenix, AZ</span>
+            </div>
+          </div>
+          <a class="sr-btn mini-cta" id="cta-finding-3" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+            Check Availability
+            <span class="arr">→</span>
+          </a>
+        </div>
+        <div class="photo">
+          <img src="assets/img/product-front.webp" alt="One pad replaces 1,000+ disposables."/>
+          <div class="cap"><em>Subject:</em>PuppyPad Medium · 28″ × 32″ · machine-washable.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finding 4 -->
+    <section class="sr-finding flip" id="finding-4">
+      <div class="wrap">
+        <div class="copy">
+          <span class="num"><span class="n"><em>4.</em></span> Built to outlast everything</span>
+          <h3>No smell. No slipping. <span class="hl">No leaks</span>.</h3>
+          <div class="body">
+            <p>The 4-layer Gravity Lock® core holds up to <b>four full pees</b>. Not a drop hits your floor.</p>
+            <p>An antimicrobial top layer destroys odor at the molecular level. <span class="hl">Your house smells like your house again.</span></p>
+            <p>Rubber dots underneath lock it to hardwood, tile, even glossy LVP. Disposables slide. A pad sliding under your foot at 6am is a hospital trip waiting to happen.</p>
+            <div class="lq">
+              "My Frenchie shreds everything. He hasn't been able to rip this pad. And there's no smell. The first product that just worked."
+              <span class="who">— Ron Ward · Sacramento, CA</span>
+            </div>
+          </div>
+          <a class="sr-btn mini-cta" id="cta-finding-4" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+            Check Availability
+            <span class="arr">→</span>
+          </a>
+        </div>
+        <div class="photo">
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/img/pad-on-floor-1.png">
+            <source src="assets/video/pad-on-floor.mp4" type="video/mp4"/>
+          </video>
+          <div class="cap"><em>Watch:</em>Gravity Lock® in action. Absorbs in under 5 seconds.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finding 5 -->
+    <section class="sr-finding" id="finding-5">
+      <div class="wrap">
+        <div class="copy">
+          <span class="num"><span class="n"><em>5.</em></span> The promise</span>
+          <h3>Try a pack for <span class="hl">90 days</span>. Risk-free.</h3>
+          <div class="body">
+            <p>We know you've been burned before. Reusables from Amazon. Spray attractants. Grass patches.</p>
+            <p>So here's the deal. Bring home a pack. Try it for 90 days. If your dog doesn't use it, we refund you. No questions. <span class="hl">We even cover return shipping.</span></p>
+            <p>Order today and you'll get three free training gifts from our trainers (instant download).</p>
+            <div class="lq">
+              "Best 100 bucks I spent. I'm actually loving having a dog again."
+              <span class="who">— Karen Brewster · Charlotte, NC</span>
+            </div>
+          </div>
+          <a class="sr-btn mini-cta" id="cta-finding-5" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+            Check Availability
+            <span class="arr">→</span>
+          </a>
+        </div>
+        <div class="photo">
+          <img src="assets/img/dog-on-pad.png" alt="Try a pack for 90 days. Risk-free."/>
+          <div class="cap"><em>Subject:</em>PuppyPad in a real American home.</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ===================== Marquee 2 (MCP Ticker) ===================== -->
+  <div class="cc-ticker sr-rule-ticker" data-ticker aria-hidden="true">
+    <div class="cc-ticker-container" reverseScroll="false" data-ticker-container editMode="false" hideImage="true" hideIcon="true">
+      <div class="cc-ticker-track cc-ticker-track--a" data-track="a">
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Patented Pheromone Woven Into Every Fiber</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">No Training Required</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Used By 200+ U.S. Shelters</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Replaces 1,000+ Disposable Pads</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Holds 4 Full Pees · Won't Leak</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">300+ Wash Cycles</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">Antimicrobial · Anti-Slip</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">90-Day Risk-Free Trial</span><span class="bullet"></span></div>
+        <div class="cc-ticker-element" data-ticker-item><span class="cc-ticker-text">150,000+ Five-Star Reviews</span><span class="bullet"></span></div>
+      </div>
+      <div class="cc-ticker-track cc-ticker-track--b" data-track="b"></div>
+    </div>
+  </div>
+
+  <!-- ===================== Letters ===================== -->
+  <section class="sr-section sr-letters" id="letters">
+    <div class="wrap">
+      <div class="sr-chapter">
+        <div class="num"><em>iv.</em></div>
+        <div class="name">What customers wrote us<em>From U.S. dog parents who switched</em></div>
+        <div class="tag">150,000+ five-star reviews</div>
+      </div>
+
+      <div class="grid">
+        <article class="sr-letter">
+          <div class="img"><img src="assets/img/review-1.png" alt="" loading="lazy" decoding="async"/></div>
+          <div class="salut">Dear PuppyPad,</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-l">"I'm 67 with bad knees. I can't keep getting on the floor to clean up after my Yorkie. <span class="hl">She walked over to this pad and used it the first night I put it down.</span> The first night. I actually teared up."</p>
+          <div class="sign">
+            <b>Debbie Marchetti</b><span> · </span><small>Houston, TX</small>
+            <span class="verified" style="display: block; margin-top: 6px;">✓ Verified buyer</span>
+          </div>
+        </article>
+
+        <article class="sr-letter">
+          <div class="img"><img src="assets/img/review-9.png" alt="" loading="lazy" decoding="async"/></div>
+          <div class="salut">To the team —</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-l">"My Maltese refused every pad I tried. I was ready to give up. <span class="hl">She sniffed this one and peed on it the same day.</span> No training. I'm honestly still in shock."</p>
+          <div class="sign">
+            <b>Margaret Lowell</b><span> · </span><small>Tampa, FL</small>
+            <span class="verified" style="display: block; margin-top: 6px;">✓ Verified buyer</span>
+          </div>
+        </article>
+
+        <article class="sr-letter">
+          <div class="img"><img src="assets/img/review-5.png" alt="" loading="lazy" decoding="async"/></div>
+          <div class="salut">Hi,</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-l">"I was spending $80 a month on disposable pads my dog wouldn't even acknowledge. <span class="hl">One PuppyPad is going strong 7 months later.</span> The math finally made sense."</p>
+          <div class="sign">
+            <b>Sarah Kissinger</b><span> · </span><small>Denver, CO</small>
+            <span class="verified" style="display: block; margin-top: 6px;">✓ Verified buyer</span>
+          </div>
+        </article>
+
+        <article class="sr-letter">
+          <div class="img"><img src="assets/img/review-3.png" alt="" loading="lazy" decoding="async"/></div>
+          <div class="salut">Just had to write —</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-l">"My breeder friend uses them in her whelping box. So I tried them. <span class="hl">It's like my dog was literally drawn to it like magic.</span> Best 100 bucks I've spent."</p>
+          <div class="sign">
+            <b>Karen Brewster</b><span> · </span><small>Charlotte, NC</small>
+            <span class="verified" style="display: block; margin-top: 6px;">✓ Verified buyer</span>
+          </div>
+        </article>
+
+        <article class="sr-letter">
+          <div class="img"><img src="assets/img/review-14.png" alt="" loading="lazy" decoding="async"/></div>
+          <div class="salut">Dear PuppyPad,</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-l">"My Frenchie shreds everything. <span class="hl">He hasn't been able to tear this pad after 4 months.</span> And honestly there's no smell at all. The first product that just worked."</p>
+          <div class="sign">
+            <b>Ron Ward</b><span> · </span><small>Sacramento, CA</small>
+            <span class="verified" style="display: block; margin-top: 6px;">✓ Verified buyer</span>
+          </div>
+        </article>
+
+        <article class="sr-letter">
+          <div class="img"><img src="assets/img/review-11.png" alt="" loading="lazy" decoding="async"/></div>
+          <div class="salut">I had to send a note.</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-l">"I have a 14-year-old rescue. Stiff hips, gives me about 30 seconds when she needs to go. <span class="hl">She uses the pad on her own when I can't get to the door.</span> Game changer."</p>
+          <div class="sign">
+            <b>Patricia Holloway</b><span> · </span><small>Cleveland, OH</small>
+            <span class="verified" style="display: block; margin-top: 6px;">✓ Verified buyer</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== The Promise (offers anchor) ===================== -->
+  <section class="sr-section sr-promise" id="offers">
+    <div class="wrap">
+      <div class="sr-chapter">
+        <div class="num"><em>v.</em></div>
+        <div class="name">Our promise<em>The risk is on us</em></div>
+        <div class="tag">90-day guarantee</div>
+      </div>
+
+      <div class="stamp">
+        <img src="assets/img/guarantee-badge.webp" alt="90-day money-back guarantee"/>
+      </div>
+
+      <h2>You've spent enough on things that didn't work. <span class="hl">This time the risk is on us.</span></h2>
+
+      <p class="lede">Bring home a pack of PuppyPads. Try them for 90 days. If your dog doesn't use them, email <b>help@teampuppypad.com</b>.</p>
+      <p class="lede">We refund you in full. No forms. No restocking fee. <b>We cover the return shipping.</b></p>
+      <p class="small">We can do this because the pheromone works. Wisconsin shelters are still using ours from two years ago.</p>
+
+      <div class="ctas">
+        <a class="sr-btn lg" id="cta-promise" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+          Check Availability &amp; Bundles
+          <span class="arr">→</span>
+        </a>
+      </div>
+
+      <div class="signoff">— The team at PuppyPad. Eau Claire, WI.</div>
+    </div>
+  </section>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="sr-footer">
+    <img src="assets/img/navy-wordmark.svg" alt="PuppyPad"/>
+    <div class="links">
+      <a href="#" action="none">FAQ</a><a href="#" action="none">Contact</a><a href="#" action="none">Shipping</a><a href="#" action="none">Returns</a><a href="#" action="none">Terms</a>
+    </div>
+    <p class="colophon">
+      © PuppyPad 2026 · PuppyPad LLC, Eau Claire, WI · Quotes from customers and the shelter director are real and lightly edited for length.
+      Results vary by dog and consistency of use. 90-day money-back guarantee. Your dog uses it or we refund you, return shipping included.
+    </p>
+  </footer>
+
+  <!-- ===================== Sticky CTA (static) ===================== -->
+  <a class="sr-sticky" id="cta-sticky" action="route" href="https://shop.puppypad.co/listicle/pdp/ww" target="_top">
+    <div class="urg">
+      <b>Try a pack for 90 days</b>
+      <small>Free U.S. shipping · 3 free training gifts</small>
+    </div>
+    <span class="sr-btn">
+      Check Availability
+      <span class="arr">→</span>
+    </span>
+  </a>
+
+</body>
+</html>
